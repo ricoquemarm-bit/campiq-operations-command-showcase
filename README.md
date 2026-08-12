@@ -2,6 +2,16 @@
 
 A responsive campsite control-center concept that turns occupancy, bookings, revenue, guest status, maintenance, and site availability into one clear operating view.
 
+## Product preview
+
+| Operations dashboard | Booking centre |
+| --- | --- |
+| ![CampIQ dashboard](screenshots/dashboard.png) | ![CampIQ bookings](screenshots/bookings.png) |
+| Site map | Maintenance workboard |
+| ![CampIQ site map](screenshots/site-map.png) | ![CampIQ maintenance](screenshots/maintenance.png) |
+
+![CampIQ performance reports](screenshots/reports.png)
+
 ## Product architecture
 
 ```mermaid
@@ -20,8 +30,9 @@ flowchart LR
 
 - Decision-ready daily overview
 - Visual occupancy and commercial KPIs
-- Site-state filtering and guest movement
-- Maintenance priorities and responsive layout
+- Searchable booking centre and site-state filtering
+- Guest workspace, maintenance workboard, and account-security interface
+- Visual performance reporting and responsive layout
 - Clear operational hierarchy for campground teams
 
 Open `demo/index.html` for the sanitized static preview. All displayed names, sites, times, and commercial values are fictional. The public repository contains no backend, authentication logic, production source, customer data, credentials, or private API contracts. The full implementation is private.
