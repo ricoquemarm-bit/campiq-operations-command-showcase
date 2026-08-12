@@ -1,0 +1,29 @@
+# CampIQ Operations Command — Portfolio Showcase
+
+A responsive campsite control-center concept that turns occupancy, bookings, revenue, guest status, maintenance, and site availability into one clear operating view.
+
+## Product architecture
+
+```mermaid
+flowchart LR
+  A[Booking channels] --> B[Reservation service]
+  C[Site and maintenance records] --> D[Operations API]
+  B --> E[CampIQ dashboard]
+  D --> E
+  E --> F[Occupancy and revenue]
+  E --> G[Arrivals and departures]
+  E --> H[Site availability]
+  E --> I[Priority work queue]
+```
+
+## Demonstrated experience
+
+- Decision-ready daily overview
+- Visual occupancy and commercial KPIs
+- Site-state filtering and guest movement
+- Maintenance priorities and responsive layout
+- Clear operational hierarchy for campground teams
+
+Open `demo/index.html` for the sanitized static preview. All displayed names, sites, times, and commercial values are fictional. The public repository contains no backend, authentication logic, production source, customer data, credentials, or private API contracts. The full implementation is private.
+
+[Rico Integration](https://ricointegration.com/)
