@@ -4,15 +4,11 @@
 
 A responsive campsite control-center concept that turns occupancy, bookings, revenue, guest status, maintenance, and site availability into one clear operating view.
 
-## Product preview
+## Matching interface details
 
-| Operations dashboard | Booking centre |
+| Command metrics and occupancy | Operations and availability |
 | --- | --- |
-| ![CampIQ dashboard](screenshots/dashboard.png) | ![CampIQ bookings](screenshots/bookings.png) |
-| Site map | Maintenance workboard |
-| ![CampIQ site map](screenshots/site-map.png) | ![CampIQ maintenance](screenshots/maintenance.png) |
-
-![CampIQ performance reports](screenshots/reports.png)
+| ![CampIQ command interface top](screenshots/interface-top.png) | ![CampIQ command interface bottom](screenshots/interface-bottom.png) |
 
 ## Product architecture
 
