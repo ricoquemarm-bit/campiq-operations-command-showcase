@@ -1,5 +1,7 @@
 # CampIQ Operations Command — Portfolio Showcase
 
+![Exact dashboard shown on Rico Integration](screenshots/portfolio-preview.png)
+
 A responsive campsite control-center concept that turns occupancy, bookings, revenue, guest status, maintenance, and site availability into one clear operating view.
 
 ## Product preview
